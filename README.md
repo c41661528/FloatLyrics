@@ -8,7 +8,7 @@ Android 的懸浮歌詞：自動偵測手機正在播放的歌（Spotify、YouTu
 
 **[⬇ 下載 FloatLyrics.apk](https://github.com/c41661528/FloatLyrics/raw/main/FloatLyrics.apk)**
 
-版本 1.10.0，需要 Android 8 以上，iPhone 不能用。
+版本 1.10.1，需要 Android 8 以上，iPhone 不能用。
 
 ## 安裝
 
